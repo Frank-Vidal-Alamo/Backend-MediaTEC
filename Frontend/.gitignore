@@ -1,3 +1,9 @@
+# Dependencias (NUNCA subir esto)
+node_modules/
+dist/
+dist-ssr/
+*.local
+
 # Logs
 logs
 *.log
@@ -11,6 +17,13 @@ node_modules
 dist
 dist-ssr
 *.local
+
+# Entorno / Secretos
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 
 # Editor directories and files
 .vscode/*
