@@ -2,6 +2,26 @@
    ValCare — Estilos Globales
    Orden obligatorio: base → components → utilities
    ============================================================ */
+ @import "tailwindcss";
+
+/* Definición de temas para Tailwind v4 */
+@theme {
+  /* Aquí registramos font-display para que @apply lo encuentre */
+  --font-display: "Sora", sans-serif;
+  --font-sans: "DM Sans", sans-serif;
+
+  /* Registramos los colores de marca */
+  --color-marca-50: #eff6ff;
+  --color-marca-100: #dbeafe;
+  --color-marca-200: #bfdbfe;
+  --color-marca-400: #60a5fa;
+  --color-marca-600: #1d4ed8;
+  --color-marca-700: #1e40af;
+  --color-marca-800: #1e3a8a;
+  --color-marca-900: #1e3a8a;
+  --color-marca-950: #0f1f5c;
+}
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;

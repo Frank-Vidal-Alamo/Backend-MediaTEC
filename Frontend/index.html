@@ -1,10 +1,19 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>frontend</title>
+    <meta name="description" content="ValCare — Clínica de Excelencia Médica" />
+    <title>ValCare — Clínica Médica</title>
+    <!-- Script para evitar flash de tema -->
+    <script>
+      (function() {
+        const tema = localStorage.getItem("valcare_tema");
+        const esOscuro = tema ? tema === "oscuro" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (esOscuro) document.documentElement.classList.add("dark");
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
